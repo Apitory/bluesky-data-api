@@ -144,7 +144,7 @@ Post — Bluesky's own post "That's just science 👇" (7,992 likes, 503 reposts
 
 ## Support
 
-Questions, a mode you want added, or a field that came back empty? Contact: **apitoryhq@gmail.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
+Questions, a mode you want added, or a field that came back empty? Contact: **support@apitory.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
 
 ---
 
